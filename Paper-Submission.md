@@ -1,8 +1,8 @@
-Após acessar seu evento no menu Events I'm Chairing, você pode editar a configuração básica necessária para abrir a submissão de artigos. Para isso, clique em "Manage Event" e siga os passos abaixo:
+Após acessar seu evento no menu 'Eventos que eu coordeno', você pode editar a configuração básica necessária para abrir a submissão de artigos. Para isso, clique em "Gerenciar evento" e siga os passos abaixo:
 
-1. Defina os tópicos da conferência em _Event > Topics_:
+1. Defina os tópicos da conferência em _Evento > Tópicos_:
 
-Você pode definir categorias e, em cada categoria, diferentes tópicos. Categorias podem ser vistas como tópicos _pai_ e podem ser criadas adicionando um novo tópico e deixando o campo _Category_ em branco. Tópicos são criados de forma similar, mas uma categoria deve ser selecionada no campo _Category_. Clique em "Save" para salvar os tópicos.
+Você pode definir categorias e, em cada categoria, diferentes tópicos. Categorias podem ser vistas como tópicos _pai_ e podem ser criadas adicionando um novo tópico e deixando o campo _Category_ em branco. Tópicos são criados de forma similar, mas uma categoria deve ser selecionada no campo _Category_. Clique em "Salvar" para salvar os tópicos.
 
 ![](images/jems_4.png)
 
@@ -50,4 +50,4 @@ Opcionalmente, você pode criar um formulário de submissão para coletar inform
 
 ![](images/jems_13.png)
 
-Próxima fase: **[Fase de Revisão de Artigos](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki/Paper-Review)**
+Próxima fase: **[Fase de Revisão de Artigos](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/Paper-Review)**

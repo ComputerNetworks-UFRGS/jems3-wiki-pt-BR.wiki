@@ -1,34 +1,34 @@
-**[Documentação JEMS3 Início](.)**
+**[JEMS3 Documentation Home](.)**
 
-**[[Índice]]**
+**[Índice](Index)**
 
-* [[Visão Geral do JEMS]]
-* [[Formulário de Registro]]
-* [[Recomendações Gerais para Usuários]]
-* [[Como usar o JEMS para meu Evento]]
-* [[Perguntas Frequentes]]
-* [[Administradores do JEMS]]
+* [Visão Geral do JEMS](JEMS-Overview)
+* [Formulário de Registro](Registration-Form)
+* [Recomendações Gerais para Usuários](General-Recommendations-for-Users)
+* [Como usar o JEMS para meu Evento](How-to-use-JEMS-for-my-Event)
+* [Perguntas Frequentes](Frequent-Asked-Questions)
+* [Administradores do JEMS](JEMS-Administrators)
 
-**[[Autores]]**
+**[Autores](Authors)**
 
-**[[Revisores]]**
+**[Revisores](Reviewer)**
 
-**[[Presidentes do TPC]]**
+**[Presidentes do TPC](TPC-Chairs)**
 
-* [[Criação do Evento]]
-* [[Submissão de Artigos]]
-* [[Revisão de Artigos]]
-* [[Fase de Réplica e Discussão]]
-* [[Fase de Seleção]]
-* [[Informações Adicionais para Presidentes do TPC]]
+* [Criação do Evento](Event-Creation)
+* [Submissão de Artigos](Paper-Submission)
+* [Revisão de Artigos](Paper-Review)
+* [Fase de Réplica e Discussão](Rebuttal-and-Discussion-Phase)
+* [Fase de Seleção](Selection-Phase)
+* [Informações Adicionais para Presidentes do TPC](TPC-Chair-Additional-Information)
 
-**[[Presidente de Publicação]]**
+**[Presidente de Publicação](Publication-Chair)**
 
-**[[Presidente de Sessão]]**
+**[Presidente de Sessão](Session-Chair)**
 
-**[[Sobre]]**
+**[Sobre](About)**
 
-* [[Sobre o JEMS]]
-* [[SBC]]
-* [[UFRGS]]
-* [[Relatórios de Clientes]]
+* [Sobre o JEMS](JEMS-About)
+* [SBC](SBC)
+* [UFRGS](UFRGS)
+* [Relatórios de Clientes](Customer-Reports)

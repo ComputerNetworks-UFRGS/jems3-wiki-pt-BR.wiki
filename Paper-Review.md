@@ -113,7 +113,7 @@ Revisões podem ser atribuídas em _Reviews -> Assignment Suggestions_. Você po
 
 ![](images/jems_21.png)
 
-O JEMS possui um [algoritmo de sugestão de atribuição](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki/TPC-Chair-Additional-Information) que considera condições como:
+O JEMS possui um [algoritmo de sugestão de atribuição](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/TPC-Chair-Additional-Information) que considera condições como:
 
 * O revisor (membro do TPC) fez bid/reclamou o artigo
 * O artigo ainda não está atribuído ao revisor
@@ -138,4 +138,4 @@ Revisores também podem ser notificados para revisões pendentes, ou seja, não 
 
 ![](images/jems_26.png)
 
-Próxima fase: **[Fase de Réplica e Discussão](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki/Rebuttal-and-Discussion-Phase)**
+Próxima fase: **[Fase de Réplica e Discussão](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/Rebuttal-and-Discussion-Phase)**

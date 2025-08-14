@@ -5,13 +5,13 @@ Esta página orienta os autores de artigos de eventos registrados no JEMS.
 Após registrar-se no sistema, qualquer usuário pode registrar artigos em conferências que aceitam registro de artigos. A lista de conferências que aceitam registros é exibida na página _Eventos_ ou na página principal do JEMS após o login. Para submeter artigos, o usuário deve seguir os seguintes passos:
 
 1. Clique no nome do evento para o qual deseja submeter um artigo na página de Eventos. Isso irá redirecioná-lo para a página inicial do evento no JEMS.
-2. Na página específica do evento, selecione a trilha de submissão apropriada e clique no botão com o rótulo "Submit".
+2. Na página específica do evento, selecione a trilha de submissão apropriada e clique no botão com o rótulo "Submeter".
 3. Preencha as informações do artigo no formulário de registro:
    - **Informações iniciais**: Informe o título e o resumo da submissão;
    - **Autor**: o sobrenome do autor ou e-mail conforme registrado no JEMS. Todos os autores do artigo devem estar registrados no JEMS antes da submissão do artigo;
    - **Tópicos**: selecione os tópicos apropriados para o artigo;
 
-4. Clique no botão **Submit** e você verá a confirmação do registro do seu artigo;
+4. Clique no botão **Submeter** e você verá a confirmação do registro do seu artigo;
 ![](images/authors_0.png)
 
 5. Faça o upload do arquivo dentro da página da submissão. Clique no **ícone de upload** para enviar o arquivo contendo seu artigo. Os formatos aceitáveis para o arquivo são definidos pelo chair da conferência, por exemplo, PDF, PS ou DOC. Você também pode fazer o upload do manuscrito posteriormente, veja abaixo.

@@ -24,4 +24,4 @@ Você pode ativar a opção Rebuttal/Discussion e definir o período (início e 
 
 Também é possível permitir que os autores visualizem as avaliações em _Reviews > Configuration > Visualization > Authors can view reviews_
 
-Próxima fase: **[Fase de Seleção e Notificação dos Artigos](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki/Selection-Phase)**
+Próxima fase: **[Fase de Seleção e Notificação dos Artigos](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/Selection-Phase)**
