@@ -2,8 +2,8 @@ Em um evento de **rodada única** (o padrão, e o jeito como o JEMS sempre funci
 
 Rodada | Quem revisa | O que acontece
 ------ | ----------- | --------------
-1. Revisão por pares | Membros do TPC | Todas as submissões são revisadas.
-2. Meta-review | Um grupo menor (por exemplo, "Area chairs") | Só as submissões que o chair **fez avançar** são consolidadas e recebem uma recomendação.
+1\. Revisão por pares | Membros do TPC | Todas as submissões são revisadas.
+2\. Meta-review | Um grupo menor (por exemplo, "Area chairs") | Só as submissões que o chair **fez avançar** são consolidadas e recebem uma recomendação.
 
 Cada rodada tem **o seu próprio**:
 
@@ -95,13 +95,13 @@ Com duas rodadas, a linha do tempo mostra o status e o número de revisões de c
 
 Passo | O que mostra | Atalho
 ----- | ------------ | ------
-1. Formulário | Se a rodada usa um formulário próprio ou ainda o da rodada 1. | _Ver formulário_
-2. Quem revisa | Os grupos do TPC que revisam (ou "Todo o TPC"). | _Escolher grupos_
-3. Prazos e regras | O prazo das revisões. | _Configurar rodada_
-4. Atribuir revisores | Quantas submissões já têm as revisões necessárias. | _Sugerir e atribuir_
-5. Andamento | Se a rodada está aberta e quantas revisões estão concluídas. | _Status por submissão_
-6. Avançar submissões | Escolher quais submissões seguem para a rodada seguinte. Na última rodada, a decisão final segue em "Notificar autores". | _Escolher submissões_
-7. Resultado da rodada (opcional) | Enviar aos autores as revisões concluídas da rodada. | _Enviar resultado_ e _Notificar autores_
+1\. Formulário | Se a rodada usa um formulário próprio ou ainda o da rodada 1. | _Ver formulário_
+2\. Quem revisa | Os grupos do TPC que revisam (ou "Todo o TPC"). | _Escolher grupos_
+3\. Prazos e regras | O prazo das revisões. | _Configurar rodada_
+4\. Atribuir revisores | Quantas submissões já têm as revisões necessárias. | _Sugerir e atribuir_
+5\. Andamento | Se a rodada está aberta e quantas revisões estão concluídas. | _Status por submissão_
+6\. Avançar submissões | Escolher quais submissões seguem para a rodada seguinte. Na última rodada, a decisão final segue em "Notificar autores". | _Escolher submissões_
+7\. Resultado da rodada (opcional) | Enviar aos autores as revisões concluídas da rodada. | _Enviar resultado_ e _Notificar autores_
 
 ![Passo 4, Atribuir revisores, mostra quantas submissões já têm as revisões necessárias](images/multi-round/37-rounds-step-assign.png#themed "Passo 4: Atribuir revisores")
 
