@@ -18,6 +18,7 @@
 * [Criação do Evento](Event-Creation)
 * [Submissão de Artigos](Paper-Submission)
 * [Revisão de Artigos](Paper-Review)
+* [Revisão em Várias Rodadas](Multi-Round-Review)
 * [Fase de Réplica e Discussão](Rebuttal-and-Discussion-Phase)
 * [Fase de Seleção](Selection-Phase)
 * [Informações Adicionais para Presidentes do TPC](TPC-Chair-Additional-Information)

@@ -14,6 +14,7 @@ Todas as fases podem ser facilmente configuradas através do **Assistente de Eve
 - **[Fase de Criação do Evento (Event Creation phase)](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/Event-Creation)**  
 - **[Fase de Submissão de Artigos (Paper Submission phase)](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/Paper-Submission)**  
 - **[Fase de Revisão de Artigos (Paper Review phase)](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/Paper-Review)**  
+- **[Revisão em Várias Rodadas (Multi-Round Review)](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/Multi-Round-Review)** (eventos com mais de uma etapa de revisão, como revisão por pares seguida de meta-review)  
 - **[Fase de Recurso e Discussão (Rebuttal and Discussion phase)](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/Rebuttal-and-Discussion-Phase)**  
 - **[Fase de Seleção e Notificação (Paper Selection and Notification phase)](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/Selection-Phase)**  
 - **[Informações Adicionais (Additional Information)](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/TPC-Chair-Additional-Information)**

@@ -1,3 +1,5 @@
+> Seu evento tem mais de uma etapa de revisão (por exemplo, revisão por pares seguida de meta-review)? Veja **[Revisão em Várias Rodadas](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/Multi-Round-Review)**. Os passos abaixo descrevem o processo padrão de rodada única, que também é a rodada 1 de um evento de várias rodadas.
+
 A fase de revisão de artigos possui os seguintes passos de configuração:
 
 1. Configurar a revisão:
