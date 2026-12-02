@@ -1,143 +1,167 @@
-> Seu evento tem mais de uma etapa de revisão (por exemplo, revisão por pares seguida de meta-review)? Veja **[Revisão em Várias Rodadas](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/Multi-Round-Review)**. Os passos abaixo descrevem o processo padrão de rodada única, que também é a rodada 1 de um evento de várias rodadas.
+Esta página descreve como preparar e conduzir a revisão dos artigos: configurar a revisão, montar o formulário de revisão, formar o TPC, atribuir as revisões e acompanhar o andamento. Todas as páginas ficam na área do chair do evento, no grupo **Revisões** do menu lateral, salvo quando indicado.
 
-A fase de revisão de artigos possui os seguintes passos de configuração:
+> Seu evento tem mais de uma etapa de revisão (por exemplo, revisão por pares seguida de meta-review)? Veja **[Revisão em Várias Rodadas](Multi-Round-Review)**. Os passos abaixo descrevem o processo padrão de rodada única, que também é a rodada 1 de um evento de várias rodadas.
 
-1. Configurar a revisão:
+## Visão geral dos passos
 
-A revisão pode ser configurada em _Reviews > Configuration_.
+Passo | Onde | O que você faz
+----- | ---- | --------------
+1\. Configurar a revisão | _Revisões > Configuração_ | Prazo, visibilidade, anonimato, bid, réplica, discussão, número de revisões, conflitos.
+2\. Montar o formulário de revisão | _Revisões > Formulário de revisão_ | Perguntas, escalas e pesos.
+3\. Ajustar os modelos de e-mail | _E-mails > Modelos de e-mail_ | Convites, lembretes e notificações da fase de revisão.
+4\. Formar o TPC | _Revisões > Pessoas_ (ou _Evento > Pessoas_) | Adicionar ou convidar os membros do TPC.
+5\. Bids | _Revisões > Configuração_ | Deixar que os membros do TPC indiquem quais artigos querem revisar.
+6\. Atribuir as revisões | _Revisões > Sugerir atribuição_ | Gerar, ajustar e confirmar as atribuições.
+7\. Notificar os revisores | _Revisões > Notificar revisores_ | Enviar convites, lembretes e avisos de atraso.
+8\. Acompanhar o andamento | _Revisões > Status por submissão_ e _Status por revisor_ | Ver quem está atrasado e quem ainda precisa de revisores.
 
-![](images/jems_14.png)
-![](images/jems_15.png)
+O **Checklist** (_Evento > Checklist_) tem essas tarefas na **Fase de revisão**.
 
-* PRAZO (DEADLINE): data esperada para o envio das revisões.
-* BLOQUEAR REVISÃO, REVISORES NÃO PODEM EDITAR A REVISÃO: permite bloquear/desbloquear revisões.
-* ANÔNIMO: controla se um membro do TPC/editor pode ver as identidades dos outros revisores de um artigo. Por padrão, se o chair do TPC for autor de um artigo, as identidades dos revisores são anonimizadas.
-* VISUALIZAÇÃO: controla se um membro do TPC/editor pode ver apenas suas próprias revisões, as revisões que ele atribuiu a outros ou todas as revisões. Também é possível permitir que autores vejam as revisões. Isso é importante caso o evento tenha uma fase de réplica.
-* ATRIBUIÇÃO E RECLAMAÇÃO DE SUBMISSÕES: controla se o membro do TPC/editor pode atribuir revisões a revisores que não são membros do TPC e se o membro do TPC pode reclamar submissões com status 'PENDENTE'.
-* RESOLUÇÃO DE CONFLITOS NA REVISÃO: com base nas revisões, o JEMS calcula o _span_ de um artigo. O span é a diferença entre a maior e a menor nota do artigo. Um span grande indica conflito. É possível definir dois limites de span (A e B). Valores de span entre A e B indicam conflito. Valores maiores que B indicam conflito sério.
-* PROCESSO DE REVISÃO: define o número de revisões necessárias por artigo e o número de revisões que cada membro do TPC deve completar.
-* RÉPLICA: permite configurar o período para a réplica.
-* MENSAGEM DE DISCUSSÃO: permite configurar o período para discussão.
+## 1. Configurar a revisão
 
-Após configurar, clique em "Save".
+Abra _Revisões > Configuração_ (página "Configurações da revisão"). As opções são organizadas em seções. Clique em **Salvar alterações** quando terminar.
 
-2. Configurar o formulário de revisão:
+Seção | O que controla
+----- | --------------
+Configurações básicas | **Double blind**: os nomes dos autores não são visíveis para os revisores.
+Limite para entrega de revisão | A **data limite padrão da revisão**. **Estender data de revisão para todas revisões** aplica uma nova data (posterior) a todas as revisões do evento; só as datas anteriores à nova são alteradas, e não há como desfazer. **Bloquear revisões após o deadline** impede que os revisores editem depois do prazo.
+Que revisões os autores podem visualizar? | **Autores podem ver revisões** e **Autores podem ver notas das revisões**. Necessário se o evento tiver fase de réplica.
+Revisões vistas pelos revisores | **Próprias**, **Próprias + Designadas** (as revisões que o membro atribuiu a outros) ou **Todas**.
+Mostrar o nome do revisor para | **Próprias + Designadas** ou **Todas**: quem pode ver os nomes dos outros revisores de um artigo. Quando um chair está entre os autores de um artigo e um membro do TPC delega a revisão a outra pessoa, a identidade desse revisor fica oculta para os chairs.
+Verificação de similaridade | Liga a verificação de similaridade com uma conta Docoloc. Veja [Informações Adicionais](TPC-Chair-Additional-Information).
+Bid | **Habilitar período de bid**, com datas de início e fim, e **Membros do TPC podem dar bid em submissões com status 'PENDENTE'**. Veja [5. Bids](#5-bids).
+Contestações (réplica) | **Habilitar e mostrar contestações**, com datas de início e fim. Veja [Fase de Réplica e Discussão](Rebuttal-and-Discussion-Phase).
+Mensagens de discussão | **Habilitar mensagens de discussão**, com datas de início e fim.
+Limites de alocação de revisão | O **número de revisões necessárias para cada submissão** e se os membros do TPC podem atribuir artigos a **revisores externos** (pessoas que não são do TPC).
+Detecção de conflitos da revisão | O JEMS calcula o **span** de um artigo: a diferença entre a maior e a menor nota que ele recebeu. Um span grande indica discordância. Defina o **limite de span A** e o **limite de span B**: span menor que A significa concordância, entre A e B indica conflito e maior que B indica conflito sério.
 
-O formulário de revisão pode ser acessado em _Reviews > Review form_. Para editar, clique em "Edit".
+![Configuração da revisão](images/jems_14.png "Configuração da revisão (layout antigo)")
+![Configuração da revisão, continuação](images/jems_15.png "Configuração da revisão, continuação (layout antigo)")
 
-![](images/jems_16.png)
+## 2. Montar o formulário de revisão
 
-Perguntas podem ser adicionadas, modificadas ou removidas do formulário de revisão. Alternativamente, você pode importar perguntas de outros eventos. As perguntas podem ter três formatos: checkbox, botões de opção (radio buttons) ou texto.
+Abra _Revisões > Formulário de revisão_ e clique em **Editar** (a página mostra uma prévia do formulário). Você pode adicionar, alterar ou remover perguntas, ou importar as perguntas de outro evento. As perguntas têm um de três tipos: **checkbox**, **radio** (escolha única) ou **texto**. Cada pergunta tem um **rótulo curto**, usado como título de coluna nas tabelas.
 
-![](images/jems_17.png)
+![Formulário de revisão](images/jems_16.png "Formulário de revisão (layout antigo)")
+![Edição de uma pergunta do formulário de revisão](images/jems_17.png "Edição do formulário de revisão (layout antigo)")
 
-Para checkbox e botões de opção, você deve definir dois parâmetros: Peso Global (Global Weight) e Peso (Weight). A soma de todos os pesos globais deve ser 1 (um) ou 0 (zero). Esses pesos são usados para calcular a média e a média global (ponderada) do artigo, que pode ser usada para ranquear os artigos. A média e a média global de um artigo são calculadas da seguinte forma:
+Para perguntas checkbox e radio, você deve definir dois parâmetros: o **Peso** e o **Peso global**. A soma de todos os pesos deve ser 1 ou 0, e o mesmo vale para a soma de todos os pesos globais (caso contrário o JEMS não salva). Esses pesos são usados para calcular a média e a média global (ponderada) do artigo, que podem ser usadas para ranquear os artigos. Na Lista de submissões elas aparecem como **Avg.** e **WAvg.**; aqui a segunda é chamada GAvg. O cálculo é o seguinte:
 
 * Média (Avg) = soma(media(i))/N, onde i: {1..N}, e N é o número de revisões do artigo
-* Média Global (GAvg) = soma(media(i)*peso(i))/soma(peso(i)), onde i: {1..N}, e N é o número de revisões do artigo
+* Média Global (GAvg) = soma(media(i)\*peso(i))/soma(peso(i)), onde i: {1..N}, e N é o número de revisões do artigo
 
 A média e o peso da i-ésima revisão são dados por:
 
-* media(i) = soma(score(j)/max_score * peso_pergunta(j) * 10), onde j: {1..M}, e M é o número de perguntas com nota na revisão i
-* peso(i) = soma(score(j)/max_score * peso_global_pergunta(j)), onde j: {1..M}, e M é o número de perguntas com nota na revisão i
+* media(i) = soma(score(j)/max_score \* peso_pergunta(j) \* 10), onde j: {1..M}, e M é o número de perguntas com nota na revisão i
+* peso(i) = soma(score(j)/max_score \* peso_global_pergunta(j)), onde j: {1..M}, e M é o número de perguntas com nota na revisão i
 
 As variáveis peso_pergunta(j) e peso_global_pergunta(j) são definidas no formulário para cada pergunta.
 
-Exemplo:
+**Exemplo.** Suponha que o formulário de revisão tenha 3 perguntas configuradas da seguinte forma:
 
-Suponha que o formulário de revisão tenha 3 perguntas configuradas da seguinte forma:
-
-Número  | Pergunta       | Notas | Peso  | Peso Global
-------- | -------------- | ------| ------| -------------
-1       | ORIGINALIDADE  | 1-5   | 0.5   | 0.0
-2       | RECOMENDAÇÃO   | 1-5   | 0.5   | 0.0
-3       | CONFIANÇA      | 1-5   | 0.0   | 1.0
+Número | Pergunta | Notas | Peso | Peso Global
+------ | -------- | ----- | ---- | -----------
+1\. | ORIGINALIDADE | 1-5 | 0.5 | 0.0
+2\. | RECOMENDAÇÃO | 1-5 | 0.5 | 0.0
+3\. | CONFIANÇA | 1-5 | 0.0 | 1.0
 
 E as revisões foram preenchidas assim:
 
 Perguntas | 1 | 2 | 3
-----------|---|---|---
+--------- | - | - | -
 Revisor 1 | 4 | 4 | 3
 Revisor 2 | 5 | 5 | 5
 Revisor 3 | 5 | 5 | 5
 
-A média e o peso de cada revisão são calculados por:
+A média e o peso de cada revisão são calculados assim:
 
-media(1) = (4/5 * 0.5 + 4/5 * 0.5 + 3/5 * 0.0) * 10 = 8
-
-media(2) = (5/5 * 0.5 + 5/5 * 0.5 + 5/5 * 0.0) * 10 = 10
-
-media(3) = (5/5 * 0.5 + 5/5 * 0.5 + 5/5 * 0.0) * 10 = 10
-
-peso(1) = (4/5 * 0.0 + 4/5 * 0.0 + 3/5 * 1.0) = 0.6
-
-peso(2) = (5/5 * 0.0 + 5/5 * 0.0 + 5/5 * 1.0) = 1.0
-
-peso(3) = (5/5 * 0.0 + 5/5 * 0.0 + 5/5 * 1.0) = 1.0
+* media(1) = (4/5 \* 0.5 + 4/5 \* 0.5 + 3/5 \* 0.0) \* 10 = 8
+* media(2) = (5/5 \* 0.5 + 5/5 \* 0.5 + 5/5 \* 0.0) \* 10 = 10
+* media(3) = (5/5 \* 0.5 + 5/5 \* 0.5 + 5/5 \* 0.0) \* 10 = 10
+* peso(1) = (4/5 \* 0.0 + 4/5 \* 0.0 + 3/5 \* 1.0) = 0.6
+* peso(2) = (5/5 \* 0.0 + 5/5 \* 0.0 + 5/5 \* 1.0) = 1.0
+* peso(3) = (5/5 \* 0.0 + 5/5 \* 0.0 + 5/5 \* 1.0) = 1.0
 
 Revisão | Média | Peso
---------|-------|------
-1       | 8     | 0.6
-2       | 10    | 1.0
-3       | 10    | 1.0
+------- | ----- | ----
+1 | 8 | 0.6
+2 | 10 | 1.0
+3 | 10 | 1.0
 
-Logo,
+Portanto,
 
-Avg = (8 + 10 + 10) / 3 = 9.33
+* Avg = (8 + 10 + 10) / 3 = 9.33
+* GAvg = (8 \* 0.6 + 10 \* 1.0 + 10 \* 1.0) / (0.6 + 1.0 + 1.0) = 9.53
 
-GAvg = (8 * 0.6 + 10 * 1.0 + 10 * 1.0) / (0.6 + 1.0 + 1.0) = 9.53
+No exemplo, o Revisor 1 deu a menor nota, mas essa revisão tem a menor influência na Média Global do artigo, porque a nota da pergunta 3 (Confiança) é menor do que a dos outros dois revisores.
 
-No exemplo, o Revisor 1 deu a menor nota, mas essa revisão tem a menor influência na Média Global do artigo, pois a nota da pergunta 3 (Confiança) é menor que a dos outros dois revisores.
+Clique em **Salvar formulário** para salvar as alterações. Se já houver revisões preenchidas, excluir uma pergunta ou opção apaga as respostas correspondentes; o JEMS pede confirmação antes.
 
-Após editar o formulário, clique em "Save Form" para salvar as alterações.
+## 3. Ajustar os modelos de e-mail
 
-3. Ajustar os templates de e-mail relacionados à fase de revisão:
+Abra _E-mails > Modelos de e-mail_ e revise os modelos da fase de revisão. O Checklist os lista: convite de revisão (_Ao atribuir revisão ao revisor_), convites confirmados e declinados, revisão criada, concluída e alterada, lembrete (_Ao lembrar revisão_), revisão atrasada (_Ao atrasar revisão_), os e-mails de delegação, o convite de TPC (_Ao convidar membro do TPC_) e sua aceitação, e o e-mail que pede aos membros do TPC que deem bid. Veja [Submissão de Artigos](Paper-Submission) para saber como funciona o editor de modelos.
 
-Vá para _E-mails > Email Templates_. Existem 11 templates que podem ser configurados. Alguns são mostrados na figura:
+![Modelos de e-mail da fase de revisão](images/jems_18.png "Modelos de e-mail (layout antigo)")
 
-![](images/jems_18.png)
+## 4. Formar o TPC
 
-4. Adicionar ou convidar membros do TPC:
+Abra _Revisões > Pessoas_ (a mesma página de _Evento > Pessoas_). Ela tem estas abas: **Membros do TPC**, **Convidados para o TPC**, **Convites declinados**, **Coordenadores do TPC** e **Coordenadores de publicações**.
 
-Membros do TPC podem ser convidados ou adicionados diretamente à lista do TPC. Para adicionar um membro, vá em _Event > People > TPC Members_ e busque por membros já registrados no JEMS. Opcionalmente, um novo usuário pode ser criado e adicionado ao TPC.
+Há duas formas de trazer alguém para o TPC:
 
-![](images/jems_19.png)
+* **Adicionar diretamente**: use **Adicionar membros ao TPC** (_Adicionar membro ao TPC diretamente, sem envio de convite_). Busque usuários já registrados no JEMS ou crie um novo. Depois você pode usar **Enviar notificação** para avisá-los (_Ao adicionar membro do TPC_).
+* **Convidar**: use **Adicionar à lista de convites** (aba **Convidados para o TPC**), defina a **data limite para aceitar o convite ao TPC**, selecione as pessoas e clique em **Enviar convite** (_Ao convidar membro do TPC_). A pessoa aceita ou declina pelo link do e-mail; os chairs também podem aceitar ou declinar em nome do convidado, e **Reenviar e-mail** envia de novo.
 
-Alternativamente, membros do TPC podem ser adicionados a uma lista de convites. Para isso, pesquise usuários existentes na barra de busca correspondente (ou crie um novo usuário). Uma lista de convites também pode ser herdada de outro evento.
+Outras ações úteis:
 
-Após definir a lista de convites, selecione os membros que receberão o e-mail de convite e clique em "Send" conforme mostrado na figura.
+* **Importar membros de outro evento** (membros ou convidados).
+* Na aba **Membros do TPC**, cada linha mostra o número de **bids**, os tópicos definidos (você pode editá-los pelo lápis) e o **grupo de TPC** do membro. Selecione várias linhas para **Atribuir a grupo**, **Enviar notificação**, **Remover** ou **Copiar**. Veja _Grupos de TPC_ em [Informações Adicionais](TPC-Chair-Additional-Information).
+* **Baixar** exporta a lista de e-mails ou uma planilha Excel.
+* Membros com conta ainda não ativada ficam marcados, com um botão para reenviar o e-mail de ativação.
 
-![](images/jems_20.png)
+![Membros do TPC](images/jems_19.png "Membros do TPC (layout antigo)")
+![Lista de convidados do TPC](images/jems_20.png "Lista de convidados do TPC (layout antigo)")
 
-5. Atribuir revisões aos membros do TPC:
+## 5. Bids
 
-Revisões podem ser atribuídas em _Reviews -> Assignment Suggestions_. Você pode selecionar a trilha, um grupo de artigos (ou todos), e um grupo de membros do TPC (ou todos). Também pode indicar valores altos (ou baixos) de _afinidade_ para aumentar (ou diminuir) a chance de uma sugestão ser feita com base na correspondência entre os tópicos de interesse do revisor e os tópicos definidos nas submissões. Para gerar uma sugestão, clique em "Generate Suggestion".
+Um **bid** é um membro do TPC dizendo que quer revisar um artigo. Em _Revisões > Configuração > Bid_, ligue **Habilitar período de bid** e defina o início e o fim. Depois, peça aos membros que deem seus bids (o Checklist tem a tarefa _Enviar e-mail para os membros do comitê darem bid em submissões para revisão_, usando _E-mails > Enviar E-mail_). Os membros também definem seus tópicos de interesse e seus conflitos de interesse. Bids, tópicos e conflitos alimentam as sugestões de atribuição.
 
-![](images/jems_21.png)
+## 6. Atribuir as revisões
 
-O JEMS possui um [algoritmo de sugestão de atribuição](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/TPC-Chair-Additional-Information) que considera condições como:
+Abra _Revisões > Sugerir atribuição_. A página é um fluxo guiado em quatro passos:
 
-* O revisor (membro do TPC) fez bid/reclamou o artigo
-* O artigo ainda não está atribuído ao revisor
-* O revisor não é autor do artigo
-* O revisor não está na lista de conflito de nenhum autor do artigo
+1. **Escopo**: quantas submissões precisam de revisores, com filtros por trilha e por grupo de submissão.
+2. **Revisores**: os membros do TPC que podem receber revisões, com carga de trabalho, bids e tópicos. Filtre por grupo de TPC.
+3. **Estratégia**: escolha **Satisfação justa dos bids** (o padrão) ou **Maior afinidade primeiro**, e os fatores de afinidade em **Configurações avançadas**. Clique em **Gerar sugestões**.
+4. **Revisar e atribuir**: confira os indicadores e, para cada submissão, troque os revisores sugeridos se quiser. Defina o **prazo de revisão** e clique em **Atribuir N revisões**.
 
-![](images/jems_22.png)
+Só submissões com status **Submetida** (e não retiradas) recebem sugestões. Submissões que já têm revisões suficientes não são tocadas, e as revisões já atribuídas aparecem travadas. Um link na página abre a **Página clássica**, com a matriz completa de sugestões. As regras usadas pelos algoritmos estão explicadas em [Informações Adicionais](TPC-Chair-Additional-Information). O processo também é descrito no capítulo [Revisão em Várias Rodadas](Multi-Round-Review), que mostra em detalhe as telas desse fluxo.
 
-Você pode refinar manualmente as sugestões feitas pelo JEMS selecionando os revisores para cada artigo. Após as alterações, clique em "SAVE".
+Um revisor também pode ser atribuído **um a um**, na seção **Revisões** da página da submissão. Esse é o único jeito de atribuir revisores que **não** são membros do TPC (quando revisores externos são permitidos).
 
-![](images/jems_23.png)
+![Sugestão de atribuição, página clássica](images/jems_21.png "Sugestão de atribuição, página clássica (layout antigo)")
+![Atribuições sugeridas](images/jems_22.png "Atribuições sugeridas (layout antigo)")
+![Ajuste dos revisores sugeridos](images/jems_23.png "Ajuste das sugestões (layout antigo)")
 
-6. Notificar revisores
+## 7. Notificar os revisores
 
-Após as revisões serem atribuídas, os revisores devem ser notificados. Para isso, vá em _Reviews > Notify Reviewers_. O JEMS lista os revisores que foram atribuídos, mas ainda não foram notificados. Revisores que foram atribuídos para revisar artigos que são (co)autoria do chair do TPC são mostrados como "Revisor Anônimo". Os e-mails de notificação são gerados usando os templates definidos no passo 3. Para notificar, clique em _Notify reviewers_. Cada revisor da lista receberá um e-mail conforme o template.
+Depois que as revisões são atribuídas, os revisores precisam ser notificados. Abra _Revisões > Notificar revisores_. A página tem três abas, cada uma usando um modelo de e-mail:
 
-![](images/jems_24.png)
+Aba | Quem recebe | Modelo
+--- | ----------- | ------
+Envia convite de revisão | Revisores que foram atribuídos mas ainda não notificados. | _Ao atribuir revisão ao revisor_
+Notifica revisões pendentes | Revisores com revisões incompletas dentro do prazo. | _Ao lembrar revisão_
+Notifica revisões atrasadas | Revisores com revisões incompletas depois do prazo. | _Ao atrasar revisão_
 
-Revisores também podem ser notificados para revisões pendentes, ou seja, não finalizadas mas dentro do prazo, ou para revisões atrasadas. O processo de revisão pode ser acompanhado pelas funções _Reviews > Status per submission_ e _Reviews > Status per user_:
+Selecione os revisores e clique em **Notificar revisores**. Uma prévia ("Notificação exemplo") mostra o e-mail, com um link para editar os modelos. Revisores que receberam por delegação a revisão de um artigo escrito (ou coescrito) por um chair do TPC aparecem como "Revisor anônimo". Em um evento de várias rodadas, a página tem um seletor de rodada.
 
-![](images/jems_25.png)
+![Notificar revisores](images/jems_24.png "Notificar revisores (layout antigo)")
 
-![](images/jems_26.png)
+## 8. Acompanhar o andamento
 
-Próxima fase: **[Fase de Réplica e Discussão](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/Rebuttal-and-Discussion-Phase)**
+* **Status por submissão** mostra, para cada artigo, quantas revisões ele tem, em que situação e quem as faz.
+* **Status por revisor** mostra a carga e o progresso de cada revisor. Use para descobrir quem está atrasado.
+
+![Status das revisões](images/jems_25.png "Status das revisões (layout antigo)")
+
+Quando as revisões terminarem, siga para a [Fase de Réplica e Discussão](Rebuttal-and-Discussion-Phase) (se o seu evento tiver uma) ou para a [Fase de Seleção](Selection-Phase).

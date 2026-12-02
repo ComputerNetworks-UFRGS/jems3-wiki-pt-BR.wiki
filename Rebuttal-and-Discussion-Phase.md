@@ -1,27 +1,38 @@
-"Rebuttal" é um texto que os autores escrevem para argumentar contra os pareceres dos revisores. O período de discussão é uma opção que o sistema oferece para que os revisores troquem mensagens. Essas opções são opcionais e a ideia é que, após os revisores terminarem as avaliações, os autores possam ver os pareceres e escrever um texto (rebuttal) tentando defender seu artigo contra as críticas. Depois que o autor escreve o rebuttal, os revisores podem visualizar, discutir trocando mensagens pelo sistema — que podem ser anônimas — e então tentar chegar a um consenso (esse é o período de discussão). Esse é o procedimento seguido por alguns chairs, mas também é possível, por exemplo, usar o período de discussão para que os revisores discutam entre si os pareceres sem um "rebuttal".
+Depois que os revisores terminam as avaliações, o evento pode ter duas atividades opcionais antes da decisão: a **réplica** (rebuttal) e a **discussão**. Elas são independentes: você pode usar as duas, só uma, ou nenhuma.
 
-Os autores das mensagens da discussão são os revisores, mas as mensagens não são identificadas. É possível mostrar a identidade dos outros revisores, mas não quem exatamente escreveu cada mensagem. A pessoa pode sempre assinar a mensagem, mas se não quiser, ela pode ser anônima. Claro que, no caso de um artigo que tenha apenas 2 revisores, eles saberão quem escreveu, mas com 3 ou mais revisores eles nunca saberão qual dos outros escreveu a mensagem, mesmo sabendo a identidade dos revisores.
+Atividade | Quem participa | O que é
+--------- | -------------- | -------
+Réplica (rebuttal) | Autores | Um texto em que os autores reagem às revisões, defendendo o artigo. Exige que os autores possam ver as revisões.
+Discussão | Revisores (e os chairs, que acompanham) | Mensagens trocadas pelos revisores de um artigo, para chegar a um consenso. Os autores nunca as veem.
 
-Em resumo, o que acontece é:
+Um fluxo típico é: os revisores terminam as revisões, os autores as leem e escrevem uma réplica, depois os revisores leem a réplica, discutem por mensagens e, se chegarem a uma nova opinião, atualizam suas revisões. A discussão também pode ser usada sozinha, para que os revisores conversem entre si sem réplica.
 
-1. Os chairs abrem as avaliações para os revisores (anônimas ou não);
-2. Os chairs abrem o período de discussão;
-3. Os revisores discutem, se acharem necessário (por meio de mensagens), e os chairs podem acompanhar as mensagens;
-4. Os revisores podem alterar suas avaliações durante esse tempo caso cheguem a um consenso via discussões.
+## Habilitando a réplica e a discussão
 
-Quando o período de discussão é aberto, os revisores **não são notificados automaticamente**; o chair do evento deve avisar os revisores que é possível discutir os pareceres. Isso pode ser feito de duas formas:
+Abra _Revisões > Configuração_ (página "Configurações da revisão"). O **Checklist** tem as mesmas tarefas na **Fase de discussão**: _Datas de rebuttal_, _Datas do período de discussão_, _Permitir que o TPC visualize revisões_ e _Notificar revisores_.
 
-1. Enviando um e-mail pelo menu _Events I'm Chairing > Manage Event > People > Send email_ para todos os revisores de todos os artigos, indicando que podem discutir os peer reviews se acharem necessário;
-2. Enviando uma mensagem inicial de discussão nos artigos que têm pareceres conflitantes. Artigos com pareceres conflitantes podem ser identificados pela informação de Span, disponível como filtro em _Events I'm Chairing > Manage Event > Submissions_.
+1. Em **Contestações**, ligue **Habilitar e mostrar contestações** e defina quando o período de réplica começa e termina.
+2. Em **Mensagens de discussão**, ligue **Habilitar mensagens de discussão** e defina quando o período de discussão começa e termina.
+3. Em **Que revisões os autores podem visualizar?**, ligue **Autores podem ver revisões** (e, se quiser, **Autores podem ver notas das revisões**). Sem isso os autores não têm o que responder.
+4. Em **Revisões vistas pelos revisores**, escolha **Todas**, para que cada revisor possa ler as revisões dos outros antes de discutir.
+5. Clique em **Salvar alterações**.
 
-Para habilitar o Rebuttal e a Discussão, basta acessar:
+![Períodos de réplica e discussão na configuração da revisão](images/jems_27.png "Seções de réplica e mensagens de discussão (layout antigo)")
 
-* _Events I'm Chairing > Manage Event > Reviews > Configuration_;
+Em um evento de várias rodadas, réplica e discussão são definidas por rodada; as mensagens e réplicas das rodadas anteriores aparecem somente para leitura. Veja [Revisão em Várias Rodadas](Multi-Round-Review).
 
-Você pode ativar a opção Rebuttal/Discussion e definir o período (início e fim) para o rebuttal/discussão.
+## O que cada pessoa vê
 
-![](images/jems_27.png)
+* Os **autores** escrevem a réplica na página da própria submissão, enquanto o período de réplica está aberto. Quando a enviam, o primeiro autor recebe um e-mail (modelo _Ao enviar rebuttal_). Eles nunca veem as mensagens de discussão.
+* Os **revisores** e os **chairs** veem a réplica e trocam mensagens de discussão na página da submissão, enquanto o período de discussão está aberto. Cada nova mensagem é enviada por e-mail aos revisores do artigo e aos chairs (modelo _Ao enviar mensagem de discussão_). Os chairs podem excluir uma mensagem.
+* **Quem escreveu cada mensagem.** As mensagens são escritas por revisores. Por padrão, um membro do TPC vê as mensagens dos outros revisores sem nome: elas aparecem como _Revisor #1_, _#2_ e assim por diante. Se você escolher **Mostrar o nome do revisor para > Todas** na configuração da revisão, os membros do TPC veem quem escreveu cada mensagem. Os chairs sempre veem os remetentes (exceto quando a identidade do revisor está oculta dos chairs por causa de um artigo de autoria de um chair, veja [Revisão de Artigos](Paper-Review)). Cada pessoa sempre vê as próprias mensagens como suas. Com apenas 2 revisores, é óbvio para cada um quem escreveu a outra mensagem.
+* **Os revisores podem alterar suas revisões** nesse período se a discussão levar a um consenso (a não ser que a revisão esteja bloqueada após o prazo).
 
-Também é possível permitir que os autores visualizem as avaliações em _Reviews > Configuration > Visualization > Authors can view reviews_
+## Abrindo a discussão
 
-Próxima fase: **[Fase de Seleção e Notificação dos Artigos](https://github.com/ComputerNetworks-UFRGS/jems3-wiki-pt-BR/wiki/Selection-Phase)**
+Quando o período de discussão começa, os revisores **não são notificados automaticamente**: o chair precisa avisá-los de que podem discutir as revisões. Há duas formas:
+
+1. Enviar um e-mail a todos os revisores em _E-mails > Enviar E-mail_. Escolha **Revisores** como destinatários (você pode restringir por trilha, grupo de submissão ou grupo de TPC) e avise que eles podem discutir as revisões se acharem necessário.
+2. Enviar uma mensagem inicial de discussão nos artigos cujas revisões estão em conflito. Para encontrá-los, use o span: em _Submissões > Lista de submissões_, mostre a coluna **Span das notas** (menu de colunas, grupo _Revisões e notas_), ordene por ela e compare com os limites de _Detecção de conflitos da revisão_ na configuração da revisão.
+
+Próxima fase: **[Fase de Seleção](Selection-Phase)**

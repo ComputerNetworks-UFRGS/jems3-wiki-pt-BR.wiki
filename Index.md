@@ -1,20 +1,30 @@
-### Bem-vindo ao JEMS!
-____________
-**JEMS** (Journal and Event Management System) suporta os processos de submissão de artigos, revisão e publicação em eventos científicos e periódicos. Para uma visão geral das funcionalidades do JEMS, você pode consultar a página [Visão Geral do JEMS](JEMS-Overview).
+O **JEMS** (Journal and Event Management System) apoia a submissão, a revisão e a publicação de artigos em eventos científicos e periódicos. Este manual explica como usá-lo, seja você autor, revisor, chair ou organizador de um evento.
 
-**Registro de Usuário**: Para usar o JEMS, os usuários devem se registrar através do [Formulário de Registro](Registration-Form) online, fornecendo informações básicas. Após isso, um link de ativação é enviado ao usuário por e-mail. Antes de usar o sistema, sugerimos que os usuários leiam as [Recomendações Gerais para Usuários](General-Recommendations-for-Users).
+## Primeiros passos
 
-**Usando o JEMS Para meu Evento**: Se você está organizando um evento (por exemplo, simpósio, conferência, workshop) e quer usar o JEMS, consulte [Como usar o JEMS para meu Evento](How-to-use-JEMS-for-my-Event).
+Página | O que você encontra
+------ | -------------------
+[Visão Geral do JEMS](JEMS-Overview) | Uma visão geral de como um evento funciona no JEMS, do pedido à decisão final.
+[Formulário de Registro](Registration-Form) | Como criar e ativar sua conta.
+[Recomendações Gerais aos Usuários](General-Recommendations-for-Users) | Boas práticas antes de começar a usar o sistema.
+[Como usar o JEMS para meu Evento](How-to-use-JEMS-for-my-Event) | O que fazer (e quanto custa) se você está organizando um evento.
+[Perguntas Frequentes](Frequent-Asked-Questions) | Respostas rápidas para problemas comuns, como recuperar a senha ou não ver um menu.
+[Administradores do JEMS](JEMS-Administrators) | Como falar com quem dá suporte ao JEMS.
 
-**Perguntas Frequentes**: Se você tiver dúvidas sobre o JEMS, por favor consulte nossa página de [Perguntas Frequentes](Frequent-Asked-Questions). Se precisar de dúvidas extras, entre em contato com um dos [Administradores do JEMS](JEMS-Administrators).
+## Preciso de ajuda
 
-**JEMS 3 - Wiki do GitHub**: Você também pode acessar o Manual do JEMS 3 no GitHub em [https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki).
-______________________
+Se você já tem uma conta, ou se o seu evento já está hospedado no JEMS, escolha a página do seu perfil:
 
-**Preciso de Ajuda**: Se você é um usuário registrado e/ou seu evento já está hospedado no JEMS, escolha uma das opções abaixo:
+Perfil | Leia esta página quando quiser...
+------ | ---------------------------------
+[Autores](Authors) | submeter um artigo, enviar arquivos, acompanhar o status, ler as revisões ou escrever um rebuttal.
+[Revisores](Reviewer) | informar seus tópicos de interesse, dar bid em submissões, aceitar um convite e escrever uma revisão.
+[TPC Chairs](TPC-Chairs) | configurar e gerenciar o seu evento: trilhas, revisores, rodadas de revisão, decisões.
+[Responsável por Publicações](Publication-Chair) | acompanhar o status de publicação dos artigos aceitos e organizar os anais.
+[Chair da Sessão](Session-Chair) | acompanhar as submissões das sessões técnicas que você coordena.
 
-- [Autores de artigos](Authors) - Para informações sobre como submeter seu artigo ou enviar seu manuscrito;
-- [Revisor de Artigos](Reviewer) - Se precisar de informações sobre como informar seus tópicos de interesse, como ver os artigos atribuídos a você ou como revisar um artigo;
-- [Presidentes do TPC](TPC-Chairs) - Se quiser informações sobre como gerenciar sua conferência;
-- [Presidente de Publicação](Publication-Chair) - Para diretrizes sobre como organizar os anais do seu evento e acompanhar o status de publicação dos artigos a serem publicados;
-- [Presidente de Sessão](Session-Chair) - Caso você esteja presidindo uma sessão técnica e queira acessar os manuscritos, informações dos autores e avaliações dos artigos dessa sessão.
+Os eventos com mais de uma etapa de revisão estão descritos em [Revisão em Várias Rodadas](Multi-Round-Review).
+
+## O manual do JEMS 3 no GitHub
+
+Você também pode ler este manual no GitHub: [https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki).
