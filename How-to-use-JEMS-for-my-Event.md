@@ -2,7 +2,7 @@ O JEMS é um serviço oferecido pela **Sociedade Brasileira de Computação** (S
 
 ## Condições
 
-Para conferências não promovidas pela SBC cujos chairs tenham interesse em usar o JEMS, a SBC cobra USD 400,00 por entrada no JEMS e USD 50,00 por entrada adicional.
+Para consulta de valores e autorizações, consulte a coordenação de eventos da SBC: [eventos@sbc.org.br](mailto:eventos@sbc.org.br).
 
 Termo | Significado
 ----- | -----------
@@ -14,7 +14,3 @@ Um administrador do JEMS da SBC é associado a cada entrada de conferência. Ess
 ## Solicitando o evento
 
 O chair solicita o evento no JEMS, em _Eventos que coordeno_ > **Solicitar novo evento**. Veja os passos na [Visão Geral do JEMS](JEMS-Overview) e a configuração nas páginas de [TPC Chairs](TPC-Chairs).
-
-## Fatura
-
-Depois que as entradas do JEMS do evento são abertas, a SBC emite uma fatura internacional. A fatura pode ser paga pouco antes do início da conferência.
