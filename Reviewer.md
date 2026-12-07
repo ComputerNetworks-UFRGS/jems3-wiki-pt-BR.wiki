@@ -8,12 +8,19 @@ Os revisores são membros do Comitê de Programa (TPC) do evento ou revisores ex
 2. Aceite ou rejeite o convite no painel de convite da página do evento. Uma janela de confirmação pede que você confirme.
 3. Depois de aceitar, o evento passa a mostrar o painel **Ações de membro do comitê**, com as opções descritas abaixo.
 
+![Página do evento com o painel de convite para o TPC e os botões de aceitar e rejeitar](images/manual/reviewer-tpc-invitation.png#themed "O painel de convite para o TPC")
+
 ## Tópicos de interesse e conflitos
 
 No painel **Ações de membro do comitê** da página do evento:
 
 * **Tópicos de interesse** abre a página _Definição de tópicos de interesse_. Para cada tópico do evento, marque **Sim**, **Neutro** ou **Não** e clique em **Salvar tópicos**. **Remover interesse dos tópicos** apaga todas as suas escolhas. O sistema usa essas escolhas para sugerir revisores.
+
+![Página Definição de tópicos de interesse com Sim, Neutro e Não para cada tópico](images/manual/reviewer-topics-of-interest.png#themed "Tópicos de interesse")
+
 * **Conflitos de Interesse** permite cadastrar pessoas ou organizações com quem você tem conflito. Elas não serão consideradas como revisoras das suas submissões, e você não revisará as delas.
+
+![Página de conflitos de interesse com a busca e a lista de conflitos cadastrados](images/manual/reviewer-conflicts-of-interest.png#themed "Conflitos de interesse")
 
 ## Dando bid em submissões
 
@@ -22,6 +29,8 @@ Quando o chair habilita o período de bid, o painel também mostra **Dar bid em 
 1. Abra a página. Ela lista as submissões que têm ao menos um dos seus tópicos de interesse, com resumo e tópicos. As cores dos tópicos indicam o seu interesse.
 2. Marque as submissões que você gostaria de revisar. Submissões já atribuídas não podem ser alteradas.
 3. Clique em **Dar bid em submissões**.
+
+![Página de bid em submissões com duas submissões marcadas](images/manual/reviewer-bids.png#themed "Bid em submissões")
 
 As datas do período definem se você ainda pode editar suas escolhas. O bid é uma preferência: a atribuição final é feita pelos chairs.
 
@@ -32,6 +41,8 @@ Abra _Minhas revisões_ para ver as revisões atribuídas a você, agrupadas por
 * Use os filtros de status, a busca e a opção **Incluir revisões antigas** para encontrar uma revisão.
 * Uma revisão pode estar em um destes status: _Revisor convidado_, _Convite confirmado_, _Convite declinado_, _Revisor lembrado_, _Revisão em atraso_, _Revisão em edição_ ou _Revisão concluída_.
 * O selo do menu mostra quantos convites estão pendentes.
+
+![Página Minhas revisões com revisões em vários status](images/manual/reviewer-my-reviews.png#themed "Minhas revisões")
 
 ## Aceitando ou declinando um convite
 
@@ -49,6 +60,8 @@ Se o convite foi enviado para uma conta do JEMS diferente da que você está usa
 4. Quando o formulário estiver completo, a página indica _Pronta para enviar_. Clique em **Enviar revisão**. Se faltarem campos obrigatórios, a página avisa _Preencha os campos obrigatórios_.
 5. **Limpar campos** apaga as respostas do formulário (o rascunho salvo só muda quando você salvar de novo).
 
+![Formulário de revisão em edição, com a barra Salvar rascunho e Enviar revisão](images/manual/reviewer-review-form.png#themed "O formulário de revisão")
+
 Se o manuscrito tiver problemas de impressão, use **Reporte problemas de impressão**. Depois do prazo, ou com a rodada fechada, a edição fica bloqueada, a menos que o chair permita revisões atrasadas.
 
 ## Delegando uma revisão
@@ -60,6 +73,8 @@ Membros do TPC podem clicar em **Delegar revisão** para passar a revisão a out
 * Quando o chair habilita, a página da submissão tem uma seção **Mensagens de discussão**, onde os revisores trocam mensagens (**Escreva sua mensagem:** e **Enviar**). Os autores não a veem.
 * Se os autores escreverem um **Rebuttal**, o cartão da revisão mostra uma marca de Rebuttal e o texto aparece na página da submissão.
 * Em eventos com várias rodadas, a discussão e o rebuttal das rodadas anteriores aparecem somente para leitura.
+
+![Seções Rebuttal e Mensagens de discussão na página da submissão, vistas por um revisor](images/manual/reviewer-discussion.png#themed "Rebuttal e discussão")
 
 ## Perguntas frequentes
 

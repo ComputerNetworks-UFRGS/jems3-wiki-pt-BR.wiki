@@ -6,6 +6,8 @@ Esta página orienta os autores de artigos em eventos hospedados no JEMS: como s
 * **Todos os autores do artigo devem estar registrados no JEMS** antes da submissão, pois são adicionados por nome ou e-mail.
 * Os eventos que aceitam submissões aparecem na página _Eventos_, que também é a primeira página depois do login.
 
+![Página Eventos listando um evento que aceita submissões](images/manual/author-events-list.png#themed "A página Eventos")
+
 ## Submetendo um artigo
 
 1. Em _Eventos_, clique no nome do evento. Isso abre a página inicial do evento.
@@ -17,16 +19,21 @@ Passo | O que preencher
 Informações iniciais | O **Título** e o **Resumo**.
 Autores | Busque os autores por nome, e-mail ou id. Você pode reordená-los arrastando e soltando.
 Tópicos | Selecione os tópicos do artigo. O chair pode definir um número mínimo e máximo de tópicos.
-Arquivos | Envie o manuscrito e os demais arquivos exigidos pela trilha (veja a próxima seção). Também é possível fazer isso depois.
 Itens extras | Perguntas adicionais definidas pelo evento, quando houver.
 
-4. No último passo, clique em **Criar**. Uma janela informa que a submissão foi criada.
+![Formulário Criar nova submissão, passo Informações iniciais, com título e resumo](images/manual/author-submit-wizard.png#themed "Passo Informações iniciais")
+
+![Formulário Criar nova submissão, passo Tópicos, com dois tópicos selecionados](images/manual/author-submit-wizard-topics.png#themed "Passo Tópicos, antes de clicar em Criar")
+
+4. No último passo, clique em **Criar**. Uma janela informa que a submissão foi criada e que ela aguarda os arquivos. Envie-os na página da submissão (veja a próxima seção).
 
 A submissão fica com o status _Rascunho_ até que você envie os arquivos exigidos pela trilha. Os rascunhos são contados no selo do menu _Minhas submissões_.
 
 ## Enviando e substituindo arquivos
 
 A página da submissão tem uma tabela de **Arquivos**. Arraste e solte um arquivo sobre a tabela, ou use o ícone de upload da linha.
+
+![Página da submissão com o selo de status, os autores, o resumo e a tabela de Arquivos](images/manual/author-submission-page.png#themed "A página da submissão")
 
 * A trilha define os **tipos de arquivo** aceitos (por exemplo, PDF), o **tamanho máximo**, o **número máximo de páginas** e o **prazo de envio** de cada arquivo. Essas regras aparecem ao lado da tabela.
 * O chair pode pedir **arquivos extras**, como um vídeo ou uma apresentação. Eles são enviados do mesmo jeito que o manuscrito.
@@ -40,9 +47,13 @@ A página da submissão tem uma tabela de **Arquivos**. Arraste e solte um arqui
 * Depois da data limite de registro, você só pode editar a submissão se o evento permitir. Caso contrário, a página mostra: _A submissão não pode ser editada porque a trilha está fechada._
 * Para alterar título, resumo, autores, tópicos ou respostas, clique em **Editar** na página da submissão.
 
+![Página Minhas submissões com um rascunho e um artigo submetido](images/manual/author-my-submissions.png#themed "Minhas submissões")
+
 ## Vendo as revisões
 
 A seção **Revisões** da página da submissão mostra as revisões **somente depois que o chair as libera**. Antes disso, a página exibe _As revisões ainda não foram disponibilizadas para os autores._
+
+![Seção Revisões com duas revisões anônimas liberadas aos autores](images/manual/author-reviews-released.png#themed "Revisões liberadas aos autores")
 
 * Os revisores são anônimos: _Revisor #1_, _Revisor #2_ e assim por diante.
 * O chair decide se as notas aparecem junto com os comentários.
@@ -58,9 +69,13 @@ O rebuttal (réplica) é um texto escrito pelos autores com seus contra-argument
 * Depois que o período fecha, o texto continua visível, mas não pode mais ser alterado.
 * A discussão entre os revisores (_Mensagens de discussão_) não é visível para os autores.
 
+![Seção Rebuttal com a caixa de texto e o botão Enviar](images/manual/author-rebuttal.png#themed "A seção Rebuttal com o período aberto")
+
 ## Retirando uma submissão
 
 Na página da submissão, abra o menu **Ações** e escolha **Retirar submissão**. Você pode informar um motivo, que é opcional. A retirada tira o artigo do processo de revisão, mas os registros dele permanecem no sistema.
+
+![Menu Ações da página da submissão](images/manual/author-actions-menu.png#themed "O menu Ações")
 
 A opção só está disponível se o chair do evento permitiu que os autores retirem submissões no status atual. Quando não é permitido, o sistema informa que não é possível retirar a submissão no momento, e você deve falar com os chairs.
 
