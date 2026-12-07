@@ -35,15 +35,14 @@ Mensagens de discussão | **Habilitar mensagens de discussão**, com datas de in
 Limites de alocação de revisão | O **número de revisões necessárias para cada submissão** e se os membros do TPC podem atribuir artigos a **revisores externos** (pessoas que não são do TPC).
 Detecção de conflitos da revisão | O JEMS calcula o **span** de um artigo: a diferença entre a maior e a menor nota que ele recebeu. Um span grande indica discordância. Defina o **limite de span A** e o **limite de span B**: span menor que A significa concordância, entre A e B indica conflito e maior que B indica conflito sério.
 
-![Configuração da revisão](images/jems_14.png "Configuração da revisão (layout antigo)")
-![Configuração da revisão, continuação](images/jems_15.png "Configuração da revisão, continuação (layout antigo)")
+![Página de configuração da revisão](images/manual/review-settings.png#themed "Configuração da revisão")
 
 ## 2. Montar o formulário de revisão
 
 Abra _Revisões > Formulário de revisão_ e clique em **Editar** (a página mostra uma prévia do formulário). Você pode adicionar, alterar ou remover perguntas, ou importar as perguntas de outro evento. As perguntas têm um de três tipos: **checkbox**, **radio** (escolha única) ou **texto**. Cada pergunta tem um **rótulo curto**, usado como título de coluna nas tabelas.
 
-![Formulário de revisão](images/jems_16.png "Formulário de revisão (layout antigo)")
-![Edição de uma pergunta do formulário de revisão](images/jems_17.png "Edição do formulário de revisão (layout antigo)")
+![Pré-visualização do formulário de revisão](images/manual/review-form.png#themed "Formulário de revisão")
+![Edição de uma pergunta do formulário de revisão](images/manual/review-form-editor.png#themed "Edição de uma pergunta do formulário de revisão")
 
 Para perguntas checkbox e radio, você deve definir dois parâmetros: o **Peso** e o **Peso global**. A soma de todos os pesos deve ser 1 ou 0, e o mesmo vale para a soma de todos os pesos globais (caso contrário o JEMS não salva). Esses pesos são usados para calcular a média e a média global (ponderada) do artigo, que podem ser usadas para ranquear os artigos. Na Lista de submissões elas aparecem como **Avg.** e **WAvg.**; aqui a segunda é chamada GAvg. O cálculo é o seguinte:
 
@@ -101,11 +100,13 @@ Clique em **Salvar formulário** para salvar as alterações. Se já houver revi
 
 Abra _E-mails > Modelos de e-mail_ e revise os modelos da fase de revisão. O Checklist os lista: convite de revisão (_Ao atribuir revisão ao revisor_), convites confirmados e declinados, revisão criada, concluída e alterada, lembrete (_Ao lembrar revisão_), revisão atrasada (_Ao atrasar revisão_), os e-mails de delegação, o convite de TPC (_Ao convidar membro do TPC_) e sua aceitação, e o e-mail que pede aos membros do TPC que deem bid. Veja [Submissão de Artigos](Paper-Submission) para saber como funciona o editor de modelos.
 
-![Modelos de e-mail da fase de revisão](images/jems_18.png "Modelos de e-mail (layout antigo)")
+![Editor do modelo de e-mail do convite de revisão](images/manual/email-template-review-invitation.png#themed "Edição do modelo do convite de revisão")
 
 ## 4. Formar o TPC
 
 Abra _Revisões > Pessoas_ (a mesma página de _Evento > Pessoas_). Ela tem estas abas: **Membros do TPC**, **Convidados para o TPC**, **Convites declinados**, **Coordenadores do TPC** e **Coordenadores de publicações**.
+
+![Abas da página Pessoas](images/manual/people-tabs.png#themed "Abas da página Pessoas")
 
 Há duas formas de trazer alguém para o TPC:
 
@@ -119,8 +120,8 @@ Outras ações úteis:
 * **Baixar** exporta a lista de e-mails ou uma planilha Excel.
 * Membros com conta ainda não ativada ficam marcados, com um botão para reenviar o e-mail de ativação.
 
-![Membros do TPC](images/jems_19.png "Membros do TPC (layout antigo)")
-![Lista de convidados do TPC](images/jems_20.png "Lista de convidados do TPC (layout antigo)")
+![Aba Membros do TPC](images/manual/people-tpc-members.png#themed "Membros do TPC")
+![Aba Convidados do TPC](images/manual/people-tpc-invitees.png#themed "Lista de convidados do TPC")
 
 ## 5. Bids
 
@@ -139,9 +140,10 @@ Só submissões com status **Submetida** (e não retiradas) recebem sugestões. 
 
 Um revisor também pode ser atribuído **um a um**, na seção **Revisões** da página da submissão. Esse é o único jeito de atribuir revisores que **não** são membros do TPC (quando revisores externos são permitidos).
 
-![Sugestão de atribuição, página clássica](images/jems_21.png "Sugestão de atribuição, página clássica (layout antigo)")
-![Atribuições sugeridas](images/jems_22.png "Atribuições sugeridas (layout antigo)")
-![Ajuste dos revisores sugeridos](images/jems_23.png "Ajuste das sugestões (layout antigo)")
+![Atribuição guiada, passo 1: Escopo](images/manual/assign-guided-scope.png#themed "Sugestões de atribuição, passo 1: Escopo")
+![Atribuição guiada, passo 2: Revisores](images/manual/assign-guided-reviewers.png#themed "Sugestões de atribuição, passo 2: Revisores")
+![Atribuição guiada, passo 3: Estratégia](images/manual/assign-guided-strategy.png#themed "Sugestões de atribuição, passo 3: Estratégia")
+![Atribuição guiada, passo 4: Revisar e atribuir](images/manual/assign-guided-review.png#themed "Sugestões de atribuição, passo 4: Revisar e atribuir")
 
 ## 7. Notificar os revisores
 
@@ -155,13 +157,13 @@ Notifica revisões atrasadas | Revisores com revisões incompletas depois do pra
 
 Selecione os revisores e clique em **Notificar revisores**. Uma prévia ("Notificação exemplo") mostra o e-mail, com um link para editar os modelos. Revisores que receberam por delegação a revisão de um artigo escrito (ou coescrito) por um chair do TPC aparecem como "Revisor anônimo". Em um evento de várias rodadas, a página tem um seletor de rodada.
 
-![Notificar revisores](images/jems_24.png "Notificar revisores (layout antigo)")
+![Página Notificar revisores](images/manual/notify-reviewers.png#themed "Notificar revisores")
 
 ## 8. Acompanhar o andamento
 
 * **Status por submissão** mostra, para cada artigo, quantas revisões ele tem, em que situação e quem as faz.
 * **Status por revisor** mostra a carga e o progresso de cada revisor. Use para descobrir quem está atrasado.
 
-![Status das revisões](images/jems_25.png "Status das revisões (layout antigo)")
+![Relatório Status por submissão](images/manual/review-status-per-submission.png#themed "Status por submissão")
 
 Quando as revisões terminarem, siga para a [Fase de Réplica e Discussão](Rebuttal-and-Discussion-Phase) (se o seu evento tiver uma) ou para a [Fase de Seleção](Selection-Phase).

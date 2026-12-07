@@ -17,7 +17,7 @@ Abra _Revisões > Configuração_ (página "Configurações da revisão"). O **C
 4. Em **Revisões vistas pelos revisores**, escolha **Todas**, para que cada revisor possa ler as revisões dos outros antes de discutir.
 5. Clique em **Salvar alterações**.
 
-![Períodos de réplica e discussão na configuração da revisão](images/jems_27.png "Seções de réplica e mensagens de discussão (layout antigo)")
+![Períodos de réplica e discussão na configuração da revisão](images/manual/review-settings.png#themed "Configurações da revisão: as seções de réplica e de mensagens de discussão")
 
 Em um evento de várias rodadas, réplica e discussão são definidas por rodada; as mensagens e réplicas das rodadas anteriores aparecem somente para leitura. Veja [Revisão em Várias Rodadas](Multi-Round-Review).
 

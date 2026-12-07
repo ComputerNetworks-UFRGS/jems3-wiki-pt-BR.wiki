@@ -10,7 +10,7 @@ Abra _Submissões > Lista de submissões_. Ela lista todas as submissões do eve
 * A legenda no rodapé mostra quantas submissões há em cada status, e a chave **Colorir linhas com status de submissão** pinta as linhas pelo status.
 * O menu **Ações** (três pontos) exporta a lista: **Baixar como página HTML** e **Baixar como planilha Excel**. **Baixar arquivos** baixa os arquivos submetidos. Em eventos de várias rodadas a lista também tem a coluna **Rodada**; veja [Revisão em Várias Rodadas](Multi-Round-Review).
 
-![Lista de submissões](images/jems_28.png "Lista de submissões (layout antigo)")
+![Lista de submissões](images/manual/submissions-list.png#themed "Lista de submissões")
 
 ## 2. Defina o status das submissões
 

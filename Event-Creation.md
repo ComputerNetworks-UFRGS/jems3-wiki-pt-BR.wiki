@@ -15,7 +15,7 @@ Processo de revisão | **Rodada única** (o processo de sempre) ou **Várias rod
 Dataverse | Opcional. Peça para usar o Dataverse da SBC para depositar os artefatos dos artigos aceitos. É só um pedido: a administração decide ao aprovar o evento.
 Coordenadores de TPC | As pessoas que serão chairs do evento. Busque usuários por nome, e-mail ou ID; você pode reordenar os chairs arrastando e soltando.
 
-![Formulário de solicitação de criação de evento](images/jems_2.png "Solicitar criação de evento (layout antigo)")
+![Formulário de solicitação de criação de evento](images/manual/event-request-form.png#themed "Solicitar criação de evento")
 
 Enquanto não for respondida, a sua solicitação fica em **Eventos Pendentes**, dentro de **Eventos que coordeno**. Você recebe um e-mail quando o pedido é aceito ou rejeitado.
 
@@ -33,7 +33,7 @@ O administrador também pode criar um evento diretamente, sem solicitação. Dep
 
 O evento aparece em **Eventos que coordeno**. Abra-o e comece pelo **Checklist**; o próximo passo é a [Fase de Submissão de Artigos](Paper-Submission).
 
-![Eventos que coordeno, com o cartão do evento](images/jems_3.png "Eventos que coordeno (layout antigo)")
+![Eventos que coordeno, com o cartão do evento e uma solicitação pendente](images/manual/events-chairing-list.png#themed "Eventos que coordeno")
 
 ## Informações do evento
 
@@ -51,8 +51,12 @@ Funções extras | **Visível apenas para o superusuário.** Liga os uploads em 
 
 As **Pré-visualizações dos cartões do evento**, no fim da página, mostram como o evento aparece na página de rosto do JEMS3 e no topo da página do evento. As trilhas exibidas no cartão são administradas em _Submissões > Trilhas_.
 
+![Página de informações do evento](images/manual/event-information.png#themed "Informações do evento")
+
 ## O dashboard do evento
 
 _Evento > Dashboard_ é a primeira página da área do chair. Ele mostra números (submissões, revisões, membros do TPC) e gráficos, como submissões por status, tópico e país, revisões por status e membros do comitê por número de revisões e por situação do convite.
 
 * Clique em **Editar dashboards** para personalizá-lo: adicione gráficos pelo painel **Componentes para dashboards**, redimensione ou remova cada gráfico e crie, renomeie ou exclua dashboards (cada dashboard é uma aba). Clique em **Sair da edição** quando terminar.
+
+![Dashboard do evento](images/manual/event-dashboard.png#themed "Dashboard do evento")

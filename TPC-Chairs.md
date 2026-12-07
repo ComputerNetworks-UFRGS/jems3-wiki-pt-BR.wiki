@@ -42,3 +42,5 @@ A página **Checklist** (_Evento > Checklist_) substitui o antigo "Assistente de
 * **Opções > Limpar seleções** desmarca todas as tarefas.
 
 O checklist é apenas uma lista de tarefas para os chairs: marcar uma tarefa não altera mais nada no evento.
+
+![Checklist do evento](images/manual/event-checklist.png#themed "Checklist")

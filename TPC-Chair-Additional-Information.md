@@ -130,3 +130,5 @@ O superusuário pode habilitar, por evento, três uploads em lote em _Evento > I
 ### Acessibilidade
 
 Todo usuário pode abrir o painel de **Acessibilidade** (um botão disponível em todas as páginas) para ajustar a interface: perfis (Baixa visão, Dislexia, TDAH e concentração, Sensível a movimento), tamanho do texto, fonte, espaçamentos, alto contraste, filtros de cor, destaque de links, foco reforçado, cursor ampliado, animações pausadas, guia ou máscara de leitura, um modo foco para as páginas de submissão e de revisão e o tradutor VLibras. O painel também lista os atalhos de teclado e leva a "Sobre a acessibilidade do JEMS".
+
+![Painel de acessibilidade](images/manual/accessibility-panel.png#themed "Painel de acessibilidade")

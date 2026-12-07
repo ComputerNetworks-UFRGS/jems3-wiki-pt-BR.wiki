@@ -19,6 +19,8 @@ Abra _Evento > Tópicos_ (página "Tópicos do evento").
 
 Os membros do TPC (revisores) podem selecionar seus tópicos de interesse. Os tópicos de interesse determinam em quais artigos o revisor pode manifestar interesse (bid) e alimentam o [algoritmo de sugestão de atribuição](TPC-Chair-Additional-Information).
 
+![Página de tópicos do evento](images/manual/event-topics.png#themed "Tópicos do evento")
+
 ## 2. Crie as trilhas e seus arquivos
 
 Uma **trilha** agrupa os artigos de um evento segundo algum critério. Um evento pode ter várias trilhas: por exemplo, uma trilha principal, uma de pôsteres, uma de demonstrações ou uma de workshops. Abra _Submissões > Trilhas_ e clique em **Adicionar** (ou no lápis, para editar uma trilha). Cada trilha tem as partes abaixo.
@@ -52,9 +54,8 @@ Você pode adicionar quantos arquivos de trilha quiser (por exemplo, um para a s
 
 Se o evento estiver conectado ao Dataverse, a trilha também tem uma **Subcoleção do Dataverse** e cada arquivo de trilha uma opção **Integrar**; veja [Informações Adicionais](TPC-Chair-Additional-Information).
 
-![Lista de trilhas do evento](images/jems_7.png "Trilhas (layout antigo)")
-![Configuração da trilha, com datas](images/jems_8.png "Datas da trilha (layout antigo)")
-![Arquivos de trilha](images/jems_9.png "Arquivos de trilha (layout antigo)")
+![Lista de trilhas do evento](images/manual/tracks-list.png#themed "Trilhas do evento")
+![Configuração da trilha: datas de registro, regras de submissão e arquivos de trilha](images/manual/track-settings.png#themed "Configuração e arquivos da trilha")
 
 ## 3. Ajuste os modelos de e-mail
 
@@ -66,8 +67,8 @@ Abra _E-mails > Modelos de e-mail_. A página lista todos os modelos do evento (
 
 O Checklist sugere revisar ao menos _E-mail upload da submissão_, _E-mail retirada da submissão_ e _E-mail mudança na submissão_.
 
-![Modelos de e-mail](images/jems_11.png "Modelos de e-mail (layout antigo)")
-![Modelo do e-mail de submissão criada](images/jems_12.png "Editor de modelo (layout antigo)")
+![Lista de modelos de e-mail](images/manual/email-templates.png#themed "Modelos de e-mail")
+![Editor de modelo de e-mail](images/manual/email-template-editor.png#themed "Editor de modelo (Ao criar submissão)")
 
 ## 4. Crie o formulário de submissão (opcional)
 
@@ -77,7 +78,7 @@ Se alguém já respondeu ao formulário, editar ou excluir uma pergunta apaga as
 
 Os autores preenchem esse formulário no passo **Itens extras** da submissão.
 
-![Formulário de submissão](images/jems_13.png "Formulário de submissão (layout antigo)")
+![Pré-visualização do formulário de submissão](images/manual/submission-form.png#themed "Formulário de submissão")
 
 ## Como os autores submetem
 
