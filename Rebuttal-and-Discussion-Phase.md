@@ -9,9 +9,9 @@ Um fluxo típico é: os revisores terminam as revisões, os autores as leem e es
 
 ## Habilitando a réplica e a discussão
 
-Abra _Revisões > Configuração_ (página "Configurações da revisão"). O **Checklist** tem as mesmas tarefas na **Fase de discussão**: _Datas de rebuttal_, _Datas do período de discussão_, _Permitir que o TPC visualize revisões_ e _Notificar revisores_.
+Abra _Revisões > Configuração_ (página "Configurações da revisão"). O **Checklist** tem as mesmas tarefas na **Fase de discussão**: _Datas de réplica_, _Datas do período de discussão_, _Permitir que o TPC visualize revisões_ e _Notificar revisores_.
 
-1. Em **Contestações**, ligue **Habilitar e mostrar contestações** e defina quando o período de réplica começa e termina.
+1. Em **Réplicas**, ligue **Habilitar e mostrar réplicas** e defina quando o período de réplica começa e termina.
 2. Em **Mensagens de discussão**, ligue **Habilitar mensagens de discussão** e defina quando o período de discussão começa e termina.
 3. Em **Que revisões os autores podem visualizar?**, ligue **Autores podem ver revisões** (e, se quiser, **Autores podem ver notas das revisões**). Sem isso os autores não têm o que responder.
 4. Em **Revisões vistas pelos revisores**, escolha **Todas**, para que cada revisor possa ler as revisões dos outros antes de discutir.
@@ -23,7 +23,7 @@ Em um evento de várias rodadas, réplica e discussão são definidas por rodada
 
 ## O que cada pessoa vê
 
-* Os **autores** escrevem a réplica na página da própria submissão, enquanto o período de réplica está aberto. Quando a enviam, o primeiro autor recebe um e-mail (modelo _Ao enviar rebuttal_). Eles nunca veem as mensagens de discussão.
+* Os **autores** escrevem a réplica na página da própria submissão, enquanto o período de réplica está aberto. Quando a enviam, o primeiro autor recebe um e-mail (modelo _Ao enviar réplica_). Eles nunca veem as mensagens de discussão.
 * Os **revisores** e os **chairs** veem a réplica e trocam mensagens de discussão na página da submissão, enquanto o período de discussão está aberto. Cada nova mensagem é enviada por e-mail aos revisores do artigo e aos chairs (modelo _Ao enviar mensagem de discussão_). Os chairs podem excluir uma mensagem.
 * **Quem escreveu cada mensagem.** As mensagens são escritas por revisores. Por padrão, um membro do TPC vê as mensagens dos outros revisores sem nome: elas aparecem como _Revisor #1_, _#2_ e assim por diante. Se você escolher **Mostrar o nome do revisor para > Todas** na configuração da revisão, os membros do TPC veem quem escreveu cada mensagem. Os chairs sempre veem os remetentes (exceto quando a identidade do revisor está oculta dos chairs por causa de um artigo de autoria de um chair, veja [Revisão de Artigos](Paper-Review)). Cada pessoa sempre vê as próprias mensagens como suas. Com apenas 2 revisores, é óbvio para cada um quem escreveu a outra mensagem.
 * **Os revisores podem alterar suas revisões** nesse período se a discussão levar a um consenso (a não ser que a revisão esteja bloqueada após o prazo).

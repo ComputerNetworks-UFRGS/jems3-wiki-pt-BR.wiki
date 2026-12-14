@@ -30,7 +30,7 @@ Revisões vistas pelos revisores | **Próprias**, **Próprias + Designadas** (as
 Mostrar o nome do revisor para | **Próprias + Designadas** ou **Todas**: quem pode ver os nomes dos outros revisores de um artigo. Quando um chair está entre os autores de um artigo e um membro do TPC delega a revisão a outra pessoa, a identidade desse revisor fica oculta para os chairs.
 Verificação de similaridade | Liga a verificação de similaridade com uma conta Docoloc. Veja [Informações Adicionais](TPC-Chair-Additional-Information).
 Bid | **Habilitar período de bid**, com datas de início e fim, e **Membros do TPC podem dar bid em submissões com status 'PENDENTE'**. Veja [5. Bids](#5-bids).
-Contestações (réplica) | **Habilitar e mostrar contestações**, com datas de início e fim. Veja [Fase de Réplica e Discussão](Rebuttal-and-Discussion-Phase).
+Réplicas | **Habilitar e mostrar réplicas**, com datas de início e fim. Veja [Fase de Réplica e Discussão](Rebuttal-and-Discussion-Phase).
 Mensagens de discussão | **Habilitar mensagens de discussão**, com datas de início e fim.
 Limites de alocação de revisão | O **número de revisões necessárias para cada submissão** e se os membros do TPC podem atribuir artigos a **revisores externos** (pessoas que não são do TPC).
 Detecção de conflitos da revisão | O JEMS calcula o **span** de um artigo: a diferença entre a maior e a menor nota que ele recebeu. Um span grande indica discordância. Defina o **limite de span A** e o **limite de span B**: span menor que A significa concordância, entre A e B indica conflito e maior que B indica conflito sério.
@@ -44,10 +44,10 @@ Abra _Revisões > Formulário de revisão_ e clique em **Editar** (a página mos
 ![Pré-visualização do formulário de revisão](images/manual/review-form.png#themed "Formulário de revisão")
 ![Edição de uma pergunta do formulário de revisão](images/manual/review-form-editor.png#themed "Edição de uma pergunta do formulário de revisão")
 
-Para perguntas checkbox e radio, você deve definir dois parâmetros: o **Peso** e o **Peso global**. A soma de todos os pesos deve ser 1 ou 0, e o mesmo vale para a soma de todos os pesos globais (caso contrário o JEMS não salva). Esses pesos são usados para calcular a média e a média global (ponderada) do artigo, que podem ser usadas para ranquear os artigos. Na Lista de submissões elas aparecem como **Avg.** e **WAvg.**; aqui a segunda é chamada GAvg. O cálculo é o seguinte:
+Para perguntas checkbox e radio, você deve definir dois parâmetros: o **Peso** e o **Peso global**. A soma de todos os pesos deve ser 1 ou 0, e o mesmo vale para a soma de todos os pesos globais (caso contrário o JEMS não salva). Esses pesos são usados para calcular a média e a média global (ponderada) do artigo, que podem ser usadas para ranquear os artigos. Na Lista de submissões elas aparecem como **Avg.** e **WAvg.**. O cálculo é o seguinte:
 
 * Média (Avg) = soma(media(i))/N, onde i: {1..N}, e N é o número de revisões do artigo
-* Média Global (GAvg) = soma(media(i)\*peso(i))/soma(peso(i)), onde i: {1..N}, e N é o número de revisões do artigo
+* Média ponderada (WAvg.) = soma(media(i)\*peso(i))/soma(peso(i)), onde i: {1..N}, e N é o número de revisões do artigo
 
 A média e o peso da i-ésima revisão são dados por:
 
@@ -90,9 +90,9 @@ Revisão | Média | Peso
 Portanto,
 
 * Avg = (8 + 10 + 10) / 3 = 9.33
-* GAvg = (8 \* 0.6 + 10 \* 1.0 + 10 \* 1.0) / (0.6 + 1.0 + 1.0) = 9.53
+* WAvg. = (8 \* 0.6 + 10 \* 1.0 + 10 \* 1.0) / (0.6 + 1.0 + 1.0) = 9.53
 
-No exemplo, o Revisor 1 deu a menor nota, mas essa revisão tem a menor influência na Média Global do artigo, porque a nota da pergunta 3 (Confiança) é menor do que a dos outros dois revisores.
+No exemplo, o Revisor 1 deu a menor nota, mas essa revisão tem a menor influência na média ponderada (WAvg.) do artigo, porque a nota da pergunta 3 (Confiança) é menor do que a dos outros dois revisores.
 
 Clique em **Salvar formulário** para salvar as alterações. Se já houver revisões preenchidas, excluir uma pergunta ou opção apaga as respostas correspondentes; o JEMS pede confirmação antes.
 

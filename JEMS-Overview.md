@@ -21,7 +21,7 @@ Atribuição | Quando a submissão termina, o chair distribui os artigos aos rev
 Revisão | Os revisores preenchem os formulários de avaliação. Em eventos com várias rodadas, o processo se repete a cada rodada.
 Classificação | O sistema gera uma lista de submissões ordenada por pontuação, usando os pesos e as escalas configurados no formulário de avaliação.
 Decisão | Com base na classificação, o chair define quais artigos são aceitos e quais são rejeitados. Os autores são notificados por e-mail.
-Publicação | Para os artigos aceitos, o responsável por publicações acompanha o status de publicação e organiza os anais.
+Publicação | Para os artigos aceitos, o coordenador de publicações acompanha o status de publicação e organiza os anais.
 
 ## Perfis no JEMS
 
@@ -30,5 +30,5 @@ Perfil | O que a pessoa faz
 [Autor](Authors) | Submete artigos e acompanha as submissões.
 [Revisor](Reviewer) | Avalia as submissões atribuídas a ele.
 [TPC Chair](TPC-Chairs) | Gerencia o evento.
-[Responsável por Publicações](Publication-Chair) | Cuida da publicação dos artigos aceitos.
-[Chair da Sessão](Session-Chair) | Coordena uma sessão técnica da programação.
+[Coordenador de Publicações](Publication-Chair) | Cuida da publicação dos artigos aceitos.
+[Coordenador de Sessão](Session-Chair) | Coordena uma sessão técnica da programação.

@@ -1,15 +1,15 @@
-O responsável por publicações acompanha a publicação dos artigos aceitos de um evento: confere quais artigos estão prontos, acessa os arquivos e organiza os anais. Esta página descreve as ferramentas disponíveis para esse perfil.
+O coordenador de publicações acompanha a publicação dos artigos aceitos de um evento: confere quais artigos estão prontos, acessa os arquivos e organiza os anais. Esta página descreve as ferramentas disponíveis para esse perfil.
 
 ## Como ter acesso
 
-Os chairs do evento designam os responsáveis por publicações na área _Pessoas_ da administração do evento. Depois disso:
+Os chairs do evento designam os coordenadores de publicações na área _Pessoas_ da administração do evento. Depois disso:
 
 1. O menu _Publicações que coordeno_ lista os seus eventos. A opção **Incluir eventos antigos** mostra os mais antigos.
 2. Clique em um evento para abrir a página dele e, em seguida, em **Gerenciar publicações**.
 
 A área do evento que se abre é restrita. O menu tem apenas _Favoritos_, _Programa_ e _Publicação_. O restante da administração não está disponível para esse perfil.
 
-## Menu do responsável por publicações
+## Menu do coordenador de publicações
 
 Menu | Itens
 ---- | -----
@@ -29,7 +29,7 @@ Controles personalizados | Controles adicionais, com título escolhido pelos cha
 
 Para cada controle, as colunas **Ver** e **Editar** dizem quais perfis o enxergam e o alteram. A seção **Pré-visualização** mostra como ficará a seção _Status de publicação_ de uma submissão para cada perfil. Dependendo do evento, também há as abas **Registro de autor** e **Transferência de direitos autorais**, nas quais a lista de submissões (um ID por linha) é atualizada com **Atualizar**. Para direitos autorais, o evento pode não usar formulário eletrônico, usar o IEEE Copyright Form (eCF) ou o formulário da SBC.
 
-O que você pode alterar depende das permissões que os chairs do evento deram ao responsável por publicações em cada controle.
+O que você pode alterar depende das permissões que os chairs do evento deram ao coordenador de publicações em cada controle.
 
 ## Status de publicação
 
@@ -55,5 +55,5 @@ No último passo, **Gerar planilhas da SOL** baixa as planilhas para a SOL. O as
 
 ## Outras páginas
 
-* [Chair da Sessão](Session-Chair): as sessões e o status de apresentação (no-show).
+* [Coordenador de Sessão](Session-Chair): as sessões e o status de apresentação (no-show).
 * [Autores](Authors): o que os autores veem sobre a publicação dos seus artigos.

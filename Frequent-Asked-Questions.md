@@ -28,8 +28,8 @@ _Eventos que coordeno_ | Sempre. Fica vazio se você não é chair, e é por ali
 _Minhas submissões_ | Você tem ao menos uma submissão.
 _Minhas revisões_ | Você já teve ao menos uma revisão atribuída.
 _TPCs que participo_ | Você é membro, ou foi convidado, do comitê de algum evento.
-_Sessões que coordeno_ | Você é chair de ao menos uma sessão. Veja [Chair da Sessão](Session-Chair).
-_Publicações que coordeno_ | Você é responsável pelas publicações de um evento. Veja [Responsável por Publicações](Publication-Chair).
+_Sessões que coordeno_ | Você coordena ao menos uma sessão. Veja [Coordenador de Sessão](Session-Chair).
+_Publicações que coordeno_ | Você coordena as publicações de um evento. Veja [Coordenador de Publicações](Publication-Chair).
 
 O botão **Gerenciar evento**, na página de um evento, só aparece para os chairs daquele evento.
 

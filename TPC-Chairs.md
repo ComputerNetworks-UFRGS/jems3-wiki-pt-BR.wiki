@@ -32,7 +32,7 @@ E-mails | Enviar E-mail, Status de e-mail, Modelos de e-mail
 Programa | Visão de calendário, Visão de página
 Publicação | Controles de publicação, Status de publicação, Anais do evento, Download de arquivos, Exportar lista BibTeX
 
-Alguns itens só aparecem quando um recurso está ligado no evento: **Rodadas de revisão** (eventos de várias rodadas), **Upload de usuários/autores**, **Upload de submissões** e **Upload de atribuição de revisões** (uploads em lote, habilitados pelo superusuário do sistema) e **Entregas no Dataverse** (eventos conectados ao Dataverse). Um responsável por publicações vê apenas os grupos **Programa** e **Publicação**.
+Alguns itens só aparecem quando um recurso está ligado no evento: **Rodadas de revisão** (eventos de várias rodadas), **Upload de usuários/autores**, **Upload de submissões** e **Upload de atribuição de revisões** (uploads em lote, habilitados pelo superusuário do sistema) e **Entregas no Dataverse** (eventos conectados ao Dataverse). Um coordenador de publicações vê apenas os grupos **Programa** e **Publicação**.
 
 ## Acompanhe as fases com o Checklist
 

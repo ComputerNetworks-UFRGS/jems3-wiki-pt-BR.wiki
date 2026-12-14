@@ -143,7 +143,7 @@ Limites de alocação de revisão | Quantas revisões cada submissão precisa e 
 Que revisões os autores podem visualizar? | Se os autores veem as revisões e as notas desta rodada.
 Revisões vistas pelos revisores | _Próprias_, _Próprias + Designadas_ ou _Todas_.
 Rodadas anteriores | Se os revisores desta rodada veem as revisões e a discussão das rodadas anteriores, se incluem notas e estatísticas delas, e se quem já revisou a submissão pode revisá-la de novo.
-Bid, Contestações (rebuttal), Mensagens de discussão | O período de cada atividade, por rodada.
+Bid, Réplicas, Mensagens de discussão | O período de cada atividade, por rodada.
 Detecção de conflitos da revisão | Limites de _span_ A e B (diferença entre notas) usados para destacar divergências.
 
 O **formulário de revisão** de cada rodada é editado pelo passo 1 (_Ver formulário_). Uma rodada nova usa o formulário da rodada 1 até você criar um próprio.

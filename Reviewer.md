@@ -68,13 +68,13 @@ Se o manuscrito tiver problemas de impressão, use **Reporte problemas de impres
 
 Membros do TPC podem clicar em **Delegar revisão** para passar a revisão a outro membro do TPC. Depois de delegar, você não consegue mais acessar a submissão. Isso só funciona se a delegação estiver habilitada no evento. Quem atribuiu a revisão pode pegá-la de volta com **Recuperar revisão**.
 
-## Discussão e rebuttal
+## Discussão e réplica
 
 * Quando o chair habilita, a página da submissão tem uma seção **Mensagens de discussão**, onde os revisores trocam mensagens (**Escreva sua mensagem:** e **Enviar**). Os autores não a veem.
-* Se os autores escreverem um **Rebuttal**, o cartão da revisão mostra uma marca de Rebuttal e o texto aparece na página da submissão.
-* Em eventos com várias rodadas, a discussão e o rebuttal das rodadas anteriores aparecem somente para leitura.
+* Se os autores escreverem uma **Réplica**, o cartão da revisão mostra uma marca de Réplica e o texto aparece na página da submissão.
+* Em eventos com várias rodadas, a discussão e a réplica das rodadas anteriores aparecem somente para leitura.
 
-![Seções Rebuttal e Mensagens de discussão na página da submissão, vistas por um revisor](images/manual/reviewer-discussion.png#themed "Rebuttal e discussão")
+![Seções Réplica e Mensagens de discussão na página da submissão, vistas por um revisor](images/manual/reviewer-discussion.png#themed "Réplica e discussão")
 
 ## Perguntas frequentes
 

@@ -94,11 +94,11 @@ Um **grupo de submissão** (chamado "paper group" em algumas telas) reúne submi
 
 ### Programa (sessões)
 
-_Programa > Visão de calendário_ organiza o programa do evento: crie sessões com título, cor, início e fim, um ou mais coordenadores de sessão, as submissões de cada sessão e quem pode ver os arquivos. _Programa > Visão de página_ mostra o programa como uma página. Os coordenadores de sessão têm guia próprio: [Chair da Sessão](Session-Chair).
+_Programa > Visão de calendário_ organiza o programa do evento: crie sessões com título, cor, início e fim, um ou mais coordenadores de sessão, as submissões de cada sessão e quem pode ver os arquivos. _Programa > Visão de página_ mostra o programa como uma página. Os coordenadores de sessão têm guia próprio: [Coordenador de Sessão](Session-Chair).
 
 ### Publicação
 
-O grupo **Publicação** tem _Controles de publicação_ (registro de autor, transferência de direitos autorais, apresentação, controles personalizados), _Status de publicação_, _Anais do evento_ (passos: ISBN/ISSN, Conteúdo, Arquivo de trilha, Seções da SOL, Índices, Pré-visualização e Gerar), _Download de arquivos_ e _Exportar lista BibTeX_. Veja [Submissão de Artigos](Paper-Submission) e o guia do [Responsável por Publicações](Publication-Chair).
+O grupo **Publicação** tem _Controles de publicação_ (registro de autor, transferência de direitos autorais, apresentação, controles personalizados), _Status de publicação_, _Anais do evento_ (passos: ISBN/ISSN, Conteúdo, Arquivo de trilha, Seções da SOL, Índices, Pré-visualização e Gerar), _Download de arquivos_ e _Exportar lista BibTeX_. Veja [Submissão de Artigos](Paper-Submission) e o guia do [Coordenador de Publicações](Publication-Chair).
 
 ### Certificados
 

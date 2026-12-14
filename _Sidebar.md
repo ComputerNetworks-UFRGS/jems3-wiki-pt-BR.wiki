@@ -23,9 +23,9 @@
 * [Fase de Seleção](Selection-Phase)
 * [Informações Adicionais para Presidentes do TPC](TPC-Chair-Additional-Information)
 
-**[Presidente de Publicação](Publication-Chair)**
+**[Coordenador de Publicações](Publication-Chair)**
 
-**[Presidente de Sessão](Session-Chair)**
+**[Coordenador de Sessão](Session-Chair)**
 
 **[Sobre](About)**
 

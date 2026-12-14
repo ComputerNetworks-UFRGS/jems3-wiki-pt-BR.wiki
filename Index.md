@@ -17,11 +17,11 @@ Se você já tem uma conta, ou se o seu evento já está hospedado no JEMS, esco
 
 Perfil | Leia esta página quando quiser...
 ------ | ---------------------------------
-[Autores](Authors) | submeter um artigo, enviar arquivos, acompanhar o status, ler as revisões ou escrever um rebuttal.
+[Autores](Authors) | submeter um artigo, enviar arquivos, acompanhar o status, ler as revisões ou escrever uma réplica.
 [Revisores](Reviewer) | informar seus tópicos de interesse, dar bid em submissões, aceitar um convite e escrever uma revisão.
 [TPC Chairs](TPC-Chairs) | configurar e gerenciar o seu evento: trilhas, revisores, rodadas de revisão, decisões.
-[Responsável por Publicações](Publication-Chair) | acompanhar o status de publicação dos artigos aceitos e organizar os anais.
-[Chair da Sessão](Session-Chair) | acompanhar as submissões das sessões técnicas que você coordena.
+[Coordenador de Publicações](Publication-Chair) | acompanhar o status de publicação dos artigos aceitos e organizar os anais.
+[Coordenador de Sessão](Session-Chair) | acompanhar as submissões das sessões técnicas que você coordena.
 
 Os eventos com mais de uma etapa de revisão estão descritos em [Revisão em Várias Rodadas](Multi-Round-Review).
 

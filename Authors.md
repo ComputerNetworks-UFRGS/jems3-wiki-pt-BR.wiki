@@ -60,16 +60,16 @@ A seção **Revisões** da página da submissão mostra as revisões **somente d
 * Em um evento com [várias rodadas de revisão](Multi-Round-Review), cada rodada tem o seu bloco, com o nome da rodada, quantas revisões estão completas e, se as notas foram liberadas, as médias. As revisões de uma rodada só aparecem quando o chair libera aquela rodada, e você pode receber o resultado de uma rodada antes da decisão final.
 * A decisão final (aceita ou rejeitada) chega por e-mail e aparece no status da submissão.
 
-## Rebuttal
+## Réplica
 
-O rebuttal (réplica) é um texto escrito pelos autores com seus contra-argumentos aos revisores. Nem todo evento o utiliza.
+A réplica (rebuttal) é um texto escrito pelos autores com seus contra-argumentos aos revisores. Nem todo evento a utiliza.
 
-* Quando o chair o habilita, a seção **Rebuttal** aparece abaixo das revisões, com as datas do período.
-* Escreva o texto em **Escreva seu rebuttal:** e clique em **Enviar**, enquanto o período estiver aberto.
+* Quando o chair a habilita, a seção **Réplica** aparece abaixo das revisões, com as datas do período.
+* Escreva o texto em **Escreva sua réplica:** e clique em **Enviar**, enquanto o período estiver aberto.
 * Depois que o período fecha, o texto continua visível, mas não pode mais ser alterado.
 * A discussão entre os revisores (_Mensagens de discussão_) não é visível para os autores.
 
-![Seção Rebuttal com a caixa de texto e o botão Enviar](images/manual/author-rebuttal.png#themed "A seção Rebuttal com o período aberto")
+![Seção Réplica com a caixa de texto e o botão Enviar](images/manual/author-rebuttal.png#themed "A seção Réplica com o período aberto")
 
 ## Retirando uma submissão
 
